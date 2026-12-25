@@ -55,7 +55,7 @@ FastAPI, faster-whisper, Ollama, ChromaDB, React
 | [FlexNet](https://github.com/saachi-surana/FlexNet) | CNN that decodes finger movement from ECoG brain signals.<br><sub>PyTorch</sub> |
 | [StellarSort](https://github.com/saachi-surana/UW-PHYS417/blob/main/Lab9_(Stellar_Classification).ipynb) | Neural network that sorts stars, galaxies, and quasars.<br><sub>PyTorch, scikit-learn</sub> |
 | [Path2Profit](https://github.com/saachi-surana/Path2Profit) | Predicts purchases from online shopping behavior.<br><sub>scikit-learn, SMOTE, gradient boosting</sub> |
-| [Notion Planner](https://github.com/saachi-surana/notion-planner) | Mac menu bar app for my calendar, tasks, Canvas assignments, and Spotify.<br><sub>Electron, React, JavaScript, SQLite</sub> |
+| [Notion Planner](https://github.com/saachi-surana/notion-planner) | Mac app for my calendar, tasks, Canvas assignments, and Spotify.<br><sub>Electron, React, JavaScript, SQLite</sub> |
 | [Nightshift](https://github.com/saachi-surana/nightshift) | Tiny neural-network creatures that evolve overnight. An AI agent built and ran it from a spec.<br><sub>TypeScript</sub> |
 
 ## Tech stack
