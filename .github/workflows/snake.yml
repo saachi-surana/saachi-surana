@@ -24,18 +24,12 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=%236e2163&color_dots=%23f3e8eb,%23e3b4df,%23b064a6,%23b81e44,%237d0a22
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23b81e44&color_dots=%2321121a,%234a1038,%237d1f58,%238f1838,%23b81e44
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23eba3bb&color_dots=%2321121a,%234a1038,%237d1f58,%238f1838,%23b81e44
 
-      # Fade the snake from head to tail like a sunset, and hold it still for
-      # anyone who prefers reduced motion
-      - name: Color the snake and respect reduced motion
+      # Hold the snake still for anyone who prefers reduced motion
+      - name: Respect reduced motion
         run: |
           sudo chown -R "$USER" dist
-          fade() { # file, then head to tail colors
-            sed -i "s|</style>|.s.s0{fill:$2}.s.s1{fill:$3}.s.s2{fill:$4}.s.s3{fill:$5}</style>|" "dist/$1"
-          }
-          fade github-snake-dark.svg "#eba3bb" "#b81e44" "#a02a66" "#8e2a80"
-          fade github-snake.svg "#b81e44" "#a02a66" "#7d1f58" "#4a1038"
           sed -i 's|</style>|@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>|' dist/*.svg
 
       # Save the streak and top languages cards next to the snake, so the README
