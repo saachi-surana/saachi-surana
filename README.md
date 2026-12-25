@@ -322,5 +322,6 @@ An HTTP load balancer written in pure Go — round-robin routing, per-backend ci
 <i>Always building something new (usually late at night. usually with too many browser tabs open.)</i>
 
 <img src=".github/assets/footer-wave.svg" width="100%" alt="Flowing red and raspberry waves"/>
+<img src="https://komarev.com/ghpvc/?username=saachi-surana" width="1" height="1" alt=""/>
 
 </div>
