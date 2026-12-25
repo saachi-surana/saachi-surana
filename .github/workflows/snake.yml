@@ -39,7 +39,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
         run: |
           last="https://raw.githubusercontent.com/$OWNER/$OWNER/output"
-          streak="https://github-readme-streak-stats.herokuapp.com/?user=$OWNER&hide_border=true&ring=c0264a&fire=c0264a"
+          streak="https://github-readme-streak-stats.herokuapp.com/?user=$OWNER&hide_border=true&ring=dc1538&fire=dc1538"
           langs="https://github-readme-stats.vercel.app/api/top-langs/?username=$OWNER&layout=compact&hide_border=true&langs_count=8&hide=jupyter%20notebook"
           save() { # file, text a good card contains, url
             if curl -fsSL --retry 3 --max-time 40 "$3" -o card.svg && grep -q "$2" card.svg; then
@@ -50,10 +50,10 @@ jobs:
               curl -fsSL --retry 3 --max-time 40 "$last/$1" -o "dist/$1" || rm -f "dist/$1"
             fi
           }
-          save streak-dark.svg "Longest Streak" "$streak&background=0d1117&stroke=6d28d9&currStreakNum=ffffff&currStreakLabel=c4b5fd&sideNums=ffffff&sideLabels=c4b5fd&dates=8b8b8b"
-          save streak.svg "Longest Streak" "$streak&background=ffffff&stroke=6d28d9&currStreakNum=4c1d95&currStreakLabel=6d28d9&sideNums=4c1d95&sideLabels=6d28d9&dates=6b6b6b"
-          save top-langs-dark.svg "lang-progress" "$langs&title_color=a78bfa&text_color=c4b5fd&bg_color=0d1117"
-          save top-langs.svg "lang-progress" "$langs&title_color=6d28d9&text_color=4c1d95&bg_color=ffffff"
+          save streak-dark.svg "Longest Streak" "$streak&background=0d1117&stroke=a03498&currStreakNum=ffffff&currStreakLabel=f72c4f&sideNums=ffffff&sideLabels=d796a2&dates=b3a3a7"
+          save streak.svg "Longest Streak" "$streak&background=ffffff&stroke=a03498&currStreakNum=3d0613&currStreakLabel=b80f2e&sideNums=3d0613&sideLabels=85297a&dates=6b6b6b"
+          save top-langs-dark.svg "lang-progress" "$langs&title_color=f72c4f&text_color=e9e0e2&bg_color=0d1117"
+          save top-langs.svg "lang-progress" "$langs&title_color=b80f2e&text_color=3d0613&bg_color=ffffff"
 
       - name: Push snake and cards to the output branch
         uses: crazy-max/ghaction-github-pages@v4
