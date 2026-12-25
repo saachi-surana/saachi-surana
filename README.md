@@ -114,7 +114,7 @@ Currently researching in **UW's BioRobotics Lab**. Previously built infrastructu
 
 A live Q&A platform for presentations and webinars (think PollEv / Slido) — AI-powered question clustering via the Gemini API, real-time upvoting, and an analytics dashboard.
 
-<img src=".github/assets/badges/next-js-b81e44.svg" alt="Next.js"/> <img src=".github/assets/badges/typescript-8e2a80.svg" alt="TypeScript"/> <img src=".github/assets/badges/postgresql-a4315a.svg" alt="PostgreSQL"/> <img src=".github/assets/badges/supabase-b81e44.svg" alt="Supabase"/> <img src=".github/assets/badges/gemini-api-8e2a80.svg" alt="Gemini API"/> <img src=".github/assets/badges/playwright-a4315a.svg" alt="Playwright"/>
+<img src=".github/assets/badges/next-js-b81e44.svg" alt="Next.js"/> <img src=".github/assets/badges/typescript-8e2a80.svg" alt="TypeScript"/> <img src=".github/assets/badges/postgresql-7d0a22.svg" alt="PostgreSQL"/> <img src=".github/assets/badges/supabase-b81e44.svg" alt="Supabase"/> <img src=".github/assets/badges/gemini-api-8e2a80.svg" alt="Gemini API"/> <img src=".github/assets/badges/playwright-7d0a22.svg" alt="Playwright"/>
 
 [github.com/saachi-surana/query](https://github.com/saachi-surana/query)
 
@@ -127,7 +127,7 @@ A live Q&A platform for presentations and webinars (think PollEv / Slido) — AI
 
 A self-hosted interview prep app — short lessons on your phone, real coding on your laptop, one streak for both.
 
-<img src=".github/assets/badges/typescript-b81e44.svg" alt="TypeScript"/> <img src=".github/assets/badges/react-native-8e2a80.svg" alt="React Native"/> <img src=".github/assets/badges/expo-a4315a.svg" alt="Expo"/>
+<img src=".github/assets/badges/typescript-b81e44.svg" alt="TypeScript"/> <img src=".github/assets/badges/react-native-8e2a80.svg" alt="React Native"/> <img src=".github/assets/badges/expo-7d0a22.svg" alt="Expo"/>
 
 [github.com/saachi-surana/leetlingo](https://github.com/saachi-surana/leetlingo)
 
@@ -140,7 +140,7 @@ A self-hosted interview prep app — short lessons on your phone, real coding on
 
 Real-time object detection paired with Claude, which sorts items using your city's recycling rules, plus a RAG pipeline over those rules, built with a small team. Took home two hackathon awards — **"Best Use of AI"** and a track award.
 
-<img src=".github/assets/badges/tensorflow-js-b81e44.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-8e2a80.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-a4315a.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-b81e44.svg" alt="FastAPI"/> <img src=".github/assets/badges/chromadb-8e2a80.svg" alt="ChromaDB"/> <img src=".github/assets/badges/langchain-a4315a.svg" alt="LangChain"/>
+<img src=".github/assets/badges/tensorflow-js-b81e44.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-8e2a80.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-7d0a22.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-b81e44.svg" alt="FastAPI"/> <img src=".github/assets/badges/chromadb-8e2a80.svg" alt="ChromaDB"/> <img src=".github/assets/badges/langchain-7d0a22.svg" alt="LangChain"/>
 
 [github.com/abhay7dev/bin-sentinel](https://github.com/abhay7dev/bin-sentinel) <sub>(hosted on a teammate's account)</sub>
 
@@ -153,7 +153,7 @@ Real-time object detection paired with Claude, which sorts items using your city
 
 A group-chat bot that finds a time that works for everyone, built with a team of four.
 
-<img src=".github/assets/badges/typescript-b81e44.svg" alt="TypeScript"/> <img src=".github/assets/badges/node-js-8e2a80.svg" alt="Node.js"/> <img src=".github/assets/badges/claude-api-a4315a.svg" alt="Claude API"/> <img src=".github/assets/badges/supabase-b81e44.svg" alt="Supabase"/>
+<img src=".github/assets/badges/typescript-b81e44.svg" alt="TypeScript"/> <img src=".github/assets/badges/node-js-8e2a80.svg" alt="Node.js"/> <img src=".github/assets/badges/claude-api-7d0a22.svg" alt="Claude API"/> <img src=".github/assets/badges/supabase-b81e44.svg" alt="Supabase"/>
 
 [github.com/az-di/Coral](https://github.com/az-di/Coral) <sub>(hosted on a teammate's account)</sub>
 
@@ -166,7 +166,7 @@ A group-chat bot that finds a time that works for everyone, built with a team of
 
 A local, on-device study assistant — all the AI runs on your machine, no cloud AI APIs.
 
-<img src=".github/assets/badges/fastapi-b81e44.svg" alt="FastAPI"/> <img src=".github/assets/badges/faster-whisper-8e2a80.svg" alt="faster-Whisper"/> <img src=".github/assets/badges/ollama-a4315a.svg" alt="Ollama"/> <img src=".github/assets/badges/chromadb-b81e44.svg" alt="ChromaDB"/>
+<img src=".github/assets/badges/fastapi-b81e44.svg" alt="FastAPI"/> <img src=".github/assets/badges/faster-whisper-8e2a80.svg" alt="faster-Whisper"/> <img src=".github/assets/badges/ollama-7d0a22.svg" alt="Ollama"/> <img src=".github/assets/badges/chromadb-b81e44.svg" alt="ChromaDB"/>
 
 [github.com/saachi-surana/studysync](https://github.com/saachi-surana/studysync)
 
@@ -218,7 +218,7 @@ A classification model built with SMOTE for class balancing and Gradient Boostin
 
 A Mac app that unifies Notion, Google Calendar, and Spotify into one place.
 
-<img src=".github/assets/badges/electron-b81e44.svg" alt="Electron"/> <img src=".github/assets/badges/react-8e2a80.svg" alt="React"/> <img src=".github/assets/badges/sqlite-a4315a.svg" alt="SQLite"/>
+<img src=".github/assets/badges/electron-b81e44.svg" alt="Electron"/> <img src=".github/assets/badges/react-8e2a80.svg" alt="React"/> <img src=".github/assets/badges/sqlite-7d0a22.svg" alt="SQLite"/>
 
 [github.com/saachi-surana/notion-planner](https://github.com/saachi-surana/notion-planner)
 
@@ -244,7 +244,7 @@ A voice assistant that can run fully local, with an Iron Man–style HUD — han
 
 A production-grade URL shortener with click analytics, Redis-cached redirects, JWT/API-key auth, rate limiting, and QR code generation.
 
-<img src=".github/assets/badges/go-chi-b81e44.svg" alt="Go (Chi)"/> <img src=".github/assets/badges/react-vite-8e2a80.svg" alt="React (Vite)"/> <img src=".github/assets/badges/tailwind-a4315a.svg" alt="Tailwind"/> <img src=".github/assets/badges/redis-b81e44.svg" alt="Redis"/>
+<img src=".github/assets/badges/go-chi-b81e44.svg" alt="Go (Chi)"/> <img src=".github/assets/badges/react-vite-8e2a80.svg" alt="React (Vite)"/> <img src=".github/assets/badges/tailwind-7d0a22.svg" alt="Tailwind"/> <img src=".github/assets/badges/redis-b81e44.svg" alt="Redis"/>
 
 [github.com/saachi-surana/snip](https://github.com/saachi-surana/snip)
 
@@ -257,7 +257,7 @@ A production-grade URL shortener with click analytics, Redis-cached redirects, J
 
 An HTTP load balancer written in pure Go — round-robin routing, per-backend circuit breakers, active health checks, Prometheus metrics, and a live Grafana dashboard.
 
-<img src=".github/assets/badges/go-b81e44.svg" alt="Go"/> <img src=".github/assets/badges/prometheus-8e2a80.svg" alt="Prometheus"/> <img src=".github/assets/badges/grafana-a4315a.svg" alt="Grafana"/>
+<img src=".github/assets/badges/go-b81e44.svg" alt="Go"/> <img src=".github/assets/badges/prometheus-8e2a80.svg" alt="Prometheus"/> <img src=".github/assets/badges/grafana-7d0a22.svg" alt="Grafana"/>
 
 [github.com/saachi-surana/trafficop](https://github.com/saachi-surana/trafficop)
 
@@ -306,7 +306,7 @@ An HTTP load balancer written in pure Go — round-robin routing, per-backend ci
   <img src=".github/assets/badges/linkedin-b81e44.svg" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/saachi-surana">
-  <img src=".github/assets/badges/github-a4315a.svg" alt="GitHub"/>
+  <img src=".github/assets/badges/github-7d0a22.svg" alt="GitHub"/>
 </a>
 <a href="https://saachi.dev">
   <img src=".github/assets/badges/portfolio-b01e42.svg" alt="Portfolio"/>
