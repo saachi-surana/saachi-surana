@@ -6,7 +6,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/typing-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/typing-light.svg">
-  <img src=".github/assets/typing-dark.svg" width="100%" alt="Backend systems, applied ML, data science, full-stack. RAG pipelines, on-device inference, systems design. Building things that feel alive."/>
+  <img src=".github/assets/typing-dark.svg" width="100%" alt="Backend systems, applied ML, full-stack. RAG pipelines, on-device inference, systems design. Building things that feel alive."/>
 </picture>
 
 <br/>
