@@ -21,7 +21,7 @@
 <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
 ## <img src=".github/assets/badges/square-8e2a80.svg" alt="" width="12"/> About <!-- accent: raspberry -->
 
-**Computer Science + Data Science** student at the **University of Washington**. Right now I'm doing undergraduate research in UW's **BioRobotics Lab**, and last summer I interned on the **Production Engineering** team at **CoreWeave**. On the side, I co-founded **The Future Is Female (TFIF)**, a STEM nonprofit, and I'm building LeetLingo. I'm drawn to backend systems, applied ML, data science, and full-stack builds — the kind of things that feel alive when you use them.
+**Computer Science + Data Science** student at the **University of Washington**. Right now I'm doing undergraduate research in UW's **BioRobotics Lab**, and last summer I interned on the **Production Engineering** team at **CoreWeave**. On the side, I co-founded **The Future Is Female (TFIF)**, a STEM nonprofit, and I'm building LeetLingo. I like backend systems, applied ML, data science, and full-stack work, mostly things that feel alive when you use them.
 
 > **Currently exploring:** RAG pipelines · on-device inference · systems design
 
