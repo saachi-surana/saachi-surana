@@ -1,10 +1,12 @@
 <!-- ══════════════════════════ HEADER ══════════════════════════ -->
 <div align="center">
 
+<img src=".github/assets/header-wave.svg" width="100%" alt="Saachi Surana. CS + Data Science @ University of Washington. A glowing arc reactor on a flowing purple-to-raspberry wave."/>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset=".github/assets/hero-light.svg">
-  <img src=".github/assets/hero-dark.svg" width="100%" alt="Saachi Surana. CS + Data Science @ University of Washington. Building things that feel alive. An arc reactor turns slowly above flowing purple and raspberry waves."/>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/typing-light.svg">
+  <img src=".github/assets/typing-dark.svg" width="100%" alt="Backend systems, applied ML, data science, full-stack. RAG pipelines, on-device inference, systems design. Building things that feel alive."/>
 </picture>
 
 <br/>
@@ -98,7 +100,7 @@
 <!-- ══════════════════════════ A QUICK NOTE ══════════════════════════ -->
 ## <img src=".github/assets/badges/square-8b5cf6.svg" alt="" width="12"/> A Quick Note <!-- accent: violet -->
 
-Currently researching in **UW's BioRobotics Lab**. Previously built infrastructure tooling as a **Production Engineering Intern at CoreWeave**, and explored particle physics + ML at the **Hsu Lab**.
+Currently researching in **UW's BioRobotics Lab**. Previously built infrastructure tooling as a **Software Engineering Intern** on the **Production Engineering team at CoreWeave**, and explored particle physics + ML at the **Hsu Lab**.
 
 ---
 
@@ -132,13 +134,13 @@ A self-hosted interview prep app — short lessons on your phone, real coding on
 </details>
 
 <details>
-<summary><b>Bin Sentinel</b> — real-time recycling detection</summary>
+<summary><b>Bin Sentinel</b> — real-time recycling detection + RAG</summary>
 
 <br/>
 
-Real-time object detection paired with Claude, which sorts items using your city's recycling rules, built with a small team. Took home two hackathon awards — **"Best Use of AI"** and a track award.
+Real-time object detection paired with Claude, which sorts items using your city's recycling rules, plus a RAG pipeline over those rules, built with a small team. Took home two hackathon awards — **"Best Use of AI"** and a track award.
 
-<img src=".github/assets/badges/tensorflow-js-4f46e5.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-6d28d9.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-7c3aed.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-4f46e5.svg" alt="FastAPI"/>
+<img src=".github/assets/badges/tensorflow-js-4f46e5.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-6d28d9.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-7c3aed.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-4f46e5.svg" alt="FastAPI"/> <img src=".github/assets/badges/chromadb-6d28d9.svg" alt="ChromaDB"/> <img src=".github/assets/badges/langchain-7c3aed.svg" alt="LangChain"/>
 
 [github.com/abhay7dev/bin-sentinel](https://github.com/abhay7dev/bin-sentinel) <sub>(hosted on a teammate's account)</sub>
 
