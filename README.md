@@ -1,7 +1,7 @@
 <!-- ══════════════════════════ HEADER ══════════════════════════ -->
 <div align="center">
 
-<img src=".github/assets/header-wave.svg" width="100%" alt="Saachi Surana. CS + Data Science @ University of Washington. A glowing arc reactor on a flowing purple-to-raspberry wave."/>
+<img src=".github/assets/header-wave.svg" width="100%" alt="Saachi Surana. CS + Data Science @ University of Washington. A glowing arc reactor on a flowing red-to-raspberry wave."/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/typing-dark.svg">
@@ -11,15 +11,15 @@
 
 <br/>
 
-<img src=".github/assets/badges/seattle-bellevue-wa-4f46e5.svg" alt="Seattle + Bellevue, WA"/>
-<img src=".github/assets/badges/university-of-washington-6d28d9.svg" alt="University of Washington"/>
+<img src=".github/assets/badges/seattle-bellevue-wa-a00f2d.svg" alt="Seattle + Bellevue, WA"/>
+<img src=".github/assets/badges/university-of-washington-85297a.svg" alt="University of Washington"/>
 
 </div>
 
 ---
 
 <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
-## <img src=".github/assets/badges/square-8b5cf6.svg" alt="" width="12"/> About <!-- accent: violet -->
+## <img src=".github/assets/badges/square-a03498.svg" alt="" width="12"/> About <!-- accent: raspberry -->
 
 **Computer Science + Data Science** student at the **University of Washington**. Right now I'm doing undergraduate research in UW's **BioRobotics Lab**, and last summer I interned on the **Production Engineering** team at **CoreWeave**. On the side, I co-founded **The Future Is Female (TFIF)**, a STEM nonprofit, and I'm building LeetLingo. I'm drawn to backend systems, applied ML, data science, and full-stack builds. The kind of things that feel alive when you use them.
 
@@ -28,7 +28,7 @@
 ---
 
 <!-- ══════════════════════════ TECH STACK ══════════════════════════ -->
-## <img src=".github/assets/badges/square-b01e42.svg" alt="" width="12"/> Tech Stack <!-- accent: red-wine -->
+## <img src=".github/assets/badges/square-dc1538.svg" alt="" width="12"/> Tech Stack <!-- accent: red -->
 
 <div align="center">
 
@@ -98,14 +98,14 @@
 ---
 
 <!-- ══════════════════════════ A QUICK NOTE ══════════════════════════ -->
-## <img src=".github/assets/badges/square-8b5cf6.svg" alt="" width="12"/> A Quick Note <!-- accent: violet -->
+## <img src=".github/assets/badges/square-a03498.svg" alt="" width="12"/> A Quick Note <!-- accent: raspberry -->
 
 Currently researching in **UW's BioRobotics Lab**. Previously built infrastructure tooling as a **Software Engineering Intern** on the **Production Engineering team at CoreWeave**, and explored particle physics + ML at the **Hsu Lab**.
 
 ---
 
 <!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
-## <img src=".github/assets/badges/square-b01e42.svg" alt="" width="12"/> Projects <!-- accent: red-wine -->
+## <img src=".github/assets/badges/square-dc1538.svg" alt="" width="12"/> Projects <!-- accent: red -->
 
 <details open>
 <summary><b>Query</b> — live Q&A platform for presentations & webinars</summary>
@@ -114,7 +114,7 @@ Currently researching in **UW's BioRobotics Lab**. Previously built infrastructu
 
 A live Q&A platform for presentations and webinars (think PollEv / Slido) — AI-powered question clustering via the Gemini API, real-time upvoting, and an analytics dashboard.
 
-<img src=".github/assets/badges/next-js-4f46e5.svg" alt="Next.js"/> <img src=".github/assets/badges/typescript-6d28d9.svg" alt="TypeScript"/> <img src=".github/assets/badges/postgresql-7c3aed.svg" alt="PostgreSQL"/> <img src=".github/assets/badges/supabase-4f46e5.svg" alt="Supabase"/> <img src=".github/assets/badges/gemini-api-6d28d9.svg" alt="Gemini API"/> <img src=".github/assets/badges/playwright-7c3aed.svg" alt="Playwright"/>
+<img src=".github/assets/badges/next-js-a00f2d.svg" alt="Next.js"/> <img src=".github/assets/badges/typescript-85297a.svg" alt="TypeScript"/> <img src=".github/assets/badges/postgresql-b80f2e.svg" alt="PostgreSQL"/> <img src=".github/assets/badges/supabase-a00f2d.svg" alt="Supabase"/> <img src=".github/assets/badges/gemini-api-85297a.svg" alt="Gemini API"/> <img src=".github/assets/badges/playwright-b80f2e.svg" alt="Playwright"/>
 
 [github.com/saachi-surana/query](https://github.com/saachi-surana/query)
 
@@ -127,7 +127,7 @@ A live Q&A platform for presentations and webinars (think PollEv / Slido) — AI
 
 A self-hosted interview prep app — short lessons on your phone, real coding on your laptop, one streak for both.
 
-<img src=".github/assets/badges/typescript-4f46e5.svg" alt="TypeScript"/> <img src=".github/assets/badges/react-native-6d28d9.svg" alt="React Native"/> <img src=".github/assets/badges/expo-7c3aed.svg" alt="Expo"/>
+<img src=".github/assets/badges/typescript-a00f2d.svg" alt="TypeScript"/> <img src=".github/assets/badges/react-native-85297a.svg" alt="React Native"/> <img src=".github/assets/badges/expo-b80f2e.svg" alt="Expo"/>
 
 [github.com/saachi-surana/leetlingo](https://github.com/saachi-surana/leetlingo)
 
@@ -140,7 +140,7 @@ A self-hosted interview prep app — short lessons on your phone, real coding on
 
 Real-time object detection paired with Claude, which sorts items using your city's recycling rules, plus a RAG pipeline over those rules, built with a small team. Took home two hackathon awards — **"Best Use of AI"** and a track award.
 
-<img src=".github/assets/badges/tensorflow-js-4f46e5.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-6d28d9.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-7c3aed.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-4f46e5.svg" alt="FastAPI"/> <img src=".github/assets/badges/chromadb-6d28d9.svg" alt="ChromaDB"/> <img src=".github/assets/badges/langchain-7c3aed.svg" alt="LangChain"/>
+<img src=".github/assets/badges/tensorflow-js-a00f2d.svg" alt="TensorFlow.js"/> <img src=".github/assets/badges/coco-ssd-85297a.svg" alt="COCO-SSD"/> <img src=".github/assets/badges/claude-b80f2e.svg" alt="Claude"/> <img src=".github/assets/badges/fastapi-a00f2d.svg" alt="FastAPI"/> <img src=".github/assets/badges/chromadb-85297a.svg" alt="ChromaDB"/> <img src=".github/assets/badges/langchain-b80f2e.svg" alt="LangChain"/>
 
 [github.com/abhay7dev/bin-sentinel](https://github.com/abhay7dev/bin-sentinel) <sub>(hosted on a teammate's account)</sub>
 
@@ -153,7 +153,7 @@ Real-time object detection paired with Claude, which sorts items using your city
 
 A group-chat bot that finds a time that works for everyone, built with a team of four.
 
-<img src=".github/assets/badges/typescript-4f46e5.svg" alt="TypeScript"/> <img src=".github/assets/badges/node-js-6d28d9.svg" alt="Node.js"/> <img src=".github/assets/badges/claude-api-7c3aed.svg" alt="Claude API"/> <img src=".github/assets/badges/supabase-4f46e5.svg" alt="Supabase"/>
+<img src=".github/assets/badges/typescript-a00f2d.svg" alt="TypeScript"/> <img src=".github/assets/badges/node-js-85297a.svg" alt="Node.js"/> <img src=".github/assets/badges/claude-api-b80f2e.svg" alt="Claude API"/> <img src=".github/assets/badges/supabase-a00f2d.svg" alt="Supabase"/>
 
 [github.com/az-di/Coral](https://github.com/az-di/Coral) <sub>(hosted on a teammate's account)</sub>
 
@@ -166,7 +166,7 @@ A group-chat bot that finds a time that works for everyone, built with a team of
 
 A local, on-device study assistant — all the AI runs on your machine, no cloud AI APIs.
 
-<img src=".github/assets/badges/fastapi-4f46e5.svg" alt="FastAPI"/> <img src=".github/assets/badges/faster-whisper-6d28d9.svg" alt="faster-Whisper"/> <img src=".github/assets/badges/ollama-7c3aed.svg" alt="Ollama"/> <img src=".github/assets/badges/chromadb-4f46e5.svg" alt="ChromaDB"/>
+<img src=".github/assets/badges/fastapi-a00f2d.svg" alt="FastAPI"/> <img src=".github/assets/badges/faster-whisper-85297a.svg" alt="faster-Whisper"/> <img src=".github/assets/badges/ollama-b80f2e.svg" alt="Ollama"/> <img src=".github/assets/badges/chromadb-a00f2d.svg" alt="ChromaDB"/>
 
 [github.com/saachi-surana/studysync](https://github.com/saachi-surana/studysync)
 
@@ -179,7 +179,7 @@ A local, on-device study assistant — all the AI runs on your machine, no cloud
 
 Brain-signal (ECoG) classification using a CNN.
 
-<img src=".github/assets/badges/pytorch-4f46e5.svg" alt="PyTorch"/>
+<img src=".github/assets/badges/pytorch-a00f2d.svg" alt="PyTorch"/>
 
 [github.com/saachi-surana/FlexNet](https://github.com/saachi-surana/FlexNet)
 
@@ -192,7 +192,7 @@ Brain-signal (ECoG) classification using a CNN.
 
 A stellar classification model trained on roughly 100k datapoints.
 
-<img src=".github/assets/badges/pytorch-4f46e5.svg" alt="PyTorch"/> <img src=".github/assets/badges/scikit-learn-6d28d9.svg" alt="scikit-learn"/>
+<img src=".github/assets/badges/pytorch-a00f2d.svg" alt="PyTorch"/> <img src=".github/assets/badges/scikit-learn-85297a.svg" alt="scikit-learn"/>
 
 [github.com/saachi-surana/UW-PHYS417](https://github.com/saachi-surana/UW-PHYS417/blob/main/Lab9_(Stellar_Classification).ipynb)
 
@@ -205,7 +205,7 @@ A stellar classification model trained on roughly 100k datapoints.
 
 A classification model built with SMOTE for class balancing and Gradient Boosting.
 
-<img src=".github/assets/badges/scikit-learn-4f46e5.svg" alt="scikit-learn"/>
+<img src=".github/assets/badges/scikit-learn-a00f2d.svg" alt="scikit-learn"/>
 
 [github.com/saachi-surana/Path2Profit](https://github.com/saachi-surana/Path2Profit)
 
@@ -218,7 +218,7 @@ A classification model built with SMOTE for class balancing and Gradient Boostin
 
 A Mac app that unifies Notion, Google Calendar, and Spotify into one place.
 
-<img src=".github/assets/badges/electron-4f46e5.svg" alt="Electron"/> <img src=".github/assets/badges/react-6d28d9.svg" alt="React"/> <img src=".github/assets/badges/sqlite-7c3aed.svg" alt="SQLite"/>
+<img src=".github/assets/badges/electron-a00f2d.svg" alt="Electron"/> <img src=".github/assets/badges/react-85297a.svg" alt="React"/> <img src=".github/assets/badges/sqlite-b80f2e.svg" alt="SQLite"/>
 
 [github.com/saachi-surana/notion-planner](https://github.com/saachi-surana/notion-planner)
 
@@ -231,7 +231,7 @@ A Mac app that unifies Notion, Google Calendar, and Spotify into one place.
 
 A voice assistant that can run fully local, with an Iron Man–style HUD — handles calendar, Spotify, and web research.
 
-<img src=".github/assets/badges/python-4f46e5.svg" alt="Python"/> <img src=".github/assets/badges/local-llm-6d28d9.svg" alt="Local LLM"/>
+<img src=".github/assets/badges/python-a00f2d.svg" alt="Python"/> <img src=".github/assets/badges/local-llm-85297a.svg" alt="Local LLM"/>
 
 [github.com/saachi-surana/Jarvis](https://github.com/saachi-surana/Jarvis)
 
@@ -244,7 +244,7 @@ A voice assistant that can run fully local, with an Iron Man–style HUD — han
 
 A production-grade URL shortener with click analytics, Redis-cached redirects, JWT/API-key auth, rate limiting, and QR code generation.
 
-<img src=".github/assets/badges/go-chi-4f46e5.svg" alt="Go (Chi)"/> <img src=".github/assets/badges/react-vite-6d28d9.svg" alt="React (Vite)"/> <img src=".github/assets/badges/tailwind-7c3aed.svg" alt="Tailwind"/> <img src=".github/assets/badges/redis-4f46e5.svg" alt="Redis"/>
+<img src=".github/assets/badges/go-chi-a00f2d.svg" alt="Go (Chi)"/> <img src=".github/assets/badges/react-vite-85297a.svg" alt="React (Vite)"/> <img src=".github/assets/badges/tailwind-b80f2e.svg" alt="Tailwind"/> <img src=".github/assets/badges/redis-a00f2d.svg" alt="Redis"/>
 
 [github.com/saachi-surana/snip](https://github.com/saachi-surana/snip)
 
@@ -257,7 +257,7 @@ A production-grade URL shortener with click analytics, Redis-cached redirects, J
 
 An HTTP load balancer written in pure Go — round-robin routing, per-backend circuit breakers, active health checks, Prometheus metrics, and a live Grafana dashboard.
 
-<img src=".github/assets/badges/go-4f46e5.svg" alt="Go"/> <img src=".github/assets/badges/prometheus-6d28d9.svg" alt="Prometheus"/> <img src=".github/assets/badges/grafana-7c3aed.svg" alt="Grafana"/>
+<img src=".github/assets/badges/go-a00f2d.svg" alt="Go"/> <img src=".github/assets/badges/prometheus-85297a.svg" alt="Prometheus"/> <img src=".github/assets/badges/grafana-b80f2e.svg" alt="Grafana"/>
 
 [github.com/saachi-surana/trafficop](https://github.com/saachi-surana/trafficop)
 
@@ -266,7 +266,7 @@ An HTTP load balancer written in pure Go — round-robin routing, per-backend ci
 ---
 
 <!-- ══════════════════════════ GITHUB ANALYTICS ══════════════════════════ -->
-## <img src=".github/assets/badges/square-b01e42.svg" alt="" width="12"/> GitHub Analytics <!-- accent: red-wine -->
+## <img src=".github/assets/badges/square-dc1538.svg" alt="" width="12"/> GitHub Analytics <!-- accent: red -->
 
 <div align="center">
 
@@ -295,21 +295,21 @@ An HTTP load balancer written in pure Go — round-robin routing, per-backend ci
 ---
 
 <!-- ══════════════════════════ CONNECT ══════════════════════════ -->
-## <img src=".github/assets/badges/square-b01e42.svg" alt="" width="12"/> Connect <!-- accent: red-wine -->
+## <img src=".github/assets/badges/square-dc1538.svg" alt="" width="12"/> Connect <!-- accent: red -->
 
 <div align="center">
 
 <a href="mailto:saachisurana@outlook.com">
-  <img src=".github/assets/badges/email-6d28d9.svg" alt="Email"/>
+  <img src=".github/assets/badges/email-85297a.svg" alt="Email"/>
 </a>
 <a href="https://www.linkedin.com/in/saachi-surana">
-  <img src=".github/assets/badges/linkedin-4f46e5.svg" alt="LinkedIn"/>
+  <img src=".github/assets/badges/linkedin-a00f2d.svg" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/saachi-surana">
-  <img src=".github/assets/badges/github-7c3aed.svg" alt="GitHub"/>
+  <img src=".github/assets/badges/github-b80f2e.svg" alt="GitHub"/>
 </a>
 <a href="https://saachi.dev">
-  <img src=".github/assets/badges/portfolio-2563eb.svg" alt="Portfolio"/>
+  <img src=".github/assets/badges/portfolio-dc1538.svg" alt="Portfolio"/>
 </a>
 
 </div>
@@ -321,6 +321,6 @@ An HTTP load balancer written in pure Go — round-robin routing, per-backend ci
 
 <i>Always building something new (usually late at night. usually with too many browser tabs open.)</i>
 
-<img src=".github/assets/footer-wave.svg" width="100%" alt="Flowing purple and raspberry waves"/>
+<img src=".github/assets/footer-wave.svg" width="100%" alt="Flowing red and raspberry waves"/>
 
 </div>
