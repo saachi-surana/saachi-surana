@@ -24,7 +24,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=%236e2163&color_dots=%23f3e8eb,%23e3b4df,%23b064a6,%23b81e44,%237d0a22
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23e9e0e2&color_dots=%2321121a,%235c1c54,%238e2a80,%23b81e44,%23e3264a
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23eba3bb&color_dots=%2321121a,%234a1038,%237d1f58,%238f1838,%23b81e44
 
       # Hold the snake still for anyone who prefers reduced motion
       - name: Respect reduced motion
@@ -32,7 +32,30 @@ jobs:
           sudo chown -R "$USER" dist
           sed -i 's|</style>|@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>|' dist/*.svg
 
-      - name: Push snake to the output branch
+      # Save the streak and top languages cards next to the snake, so the README
+      # never depends on those services being up. If one fails, keep the last good copy.
+      - name: Save GitHub cards
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          last="https://raw.githubusercontent.com/$OWNER/$OWNER/output"
+          streak="https://github-readme-streak-stats.herokuapp.com/?user=$OWNER&hide_border=true&ring=b81e44&fire=b81e44"
+          langs="https://github-readme-stats.vercel.app/api/top-langs/?username=$OWNER&layout=compact&hide_border=true&langs_count=8&hide=jupyter%20notebook"
+          save() { # file, text a good card contains, url
+            if curl -fsSL --retry 3 --max-time 40 "$3" -o card.svg && grep -q "$2" card.svg; then
+              # Show the card right away instead of fading in
+              sed 's|</style>|*{animation:none!important;opacity:1!important}</style>|' card.svg > "dist/$1"
+            else
+              echo "::warning::$1 failed, keeping the last good copy"
+              curl -fsSL --retry 3 --max-time 40 "$last/$1" -o "dist/$1" || rm -f "dist/$1"
+            fi
+          }
+          save streak-dark.svg "Longest Streak" "$streak&background=0d1117&stroke=8e2a80&currStreakNum=ffffff&currStreakLabel=e3264a&sideNums=ffffff&sideLabels=c2a5ac&dates=b3a3a7"
+          save streak.svg "Longest Streak" "$streak&background=ffffff&stroke=8e2a80&currStreakNum=3d0613&currStreakLabel=b81e44&sideNums=3d0613&sideLabels=a4315a&dates=6b6b6b"
+          save top-langs-dark.svg "lang-progress" "$langs&title_color=e3264a&text_color=e9e0e2&bg_color=0d1117"
+          save top-langs.svg "lang-progress" "$langs&title_color=b81e44&text_color=3d0613&bg_color=ffffff"
+
+      - name: Push snake and cards to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
