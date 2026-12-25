@@ -24,7 +24,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=%236e2163&color_dots=%23f3e8eb,%23e3b4df,%23b064a6,%23b81e44,%237d0a22
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23e9e0e2&color_dots=%2321121a,%235c1c54,%238e2a80,%23b81e44,%23e3264a
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23f72c4f&color_dots=%2321121a,%234a1038,%237d1f58,%238f1838,%23b81e44
 
       # Hold the snake still for anyone who prefers reduced motion
       - name: Respect reduced motion
