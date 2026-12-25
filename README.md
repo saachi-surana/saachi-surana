@@ -1,294 +1,93 @@
-<!-- ══════════════════════════ HEADER ══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,40:7c3aed,72:a4315a,100:b81e44&height=210&section=header&text=Saachi%20Surana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%2B%20Data%20Science%20%40%20UW%20%20%7C%20%20Building%20things%20that%20feel%20alive&descAlignY=58&descSize=18" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/hero-light.svg">
+  <img src=".github/assets/hero-dark.svg" width="100%" alt="Saachi Surana. CS + Data Science @ University of Washington. Building things that feel alive. An arc reactor turns slowly above flowing raspberry and purple waves.">
+</picture>
 
-<a href="https://saachi.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Backend+systems+%7C+Applied+ML+%7C+Full-stack;RAG+pipelines+%E2%80%A2+On-device+inference+%E2%80%A2+Systems+design;Building+things+that+feel+alive" alt="what I do"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Bellevue,_WA-4F46E5?style=flat-square" alt="location"/>
-<img src="https://img.shields.io/badge/🎓_University_of_Washington-6D28D9?style=flat-square" alt="school"/>
-<img src="https://komarev.com/ghpvc/?username=saachi-surana&style=flat-square&color=7C3AED&label=Profile+Views" alt="views"/>
+**[saachi.dev](https://saachi.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/saachi-surana)** &nbsp;·&nbsp; **[Email](mailto:saachisurana@outlook.com)**
 
 </div>
 
----
+## About
 
-<!-- ══════════════════════════ ABOUT ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-8B5CF6?style=flat-square" width="12"/> About <!-- accent: violet -->
+I'm Saachi, a CS and Data Science student at the University of Washington, minoring in Entrepreneurship. I like backend systems, applied ML, and full-stack work, mostly things that feel alive when you use them.
 
-**Computer Science + Data Science** student at the **University of Washington**. Right now I'm interning on the **Production Engineering** team at **CoreWeave** and doing undergraduate research in UW's **BioRobotics Lab**. On the side, I founded **The Future Is Female (TFIF)**, a STEM nonprofit, and I'm building Query. I'm drawn to backend systems, applied ML, and full-stack builds. The kind of things that feel alive when you use them.
+Last summer I was a software engineering intern on the Production Engineering team at CoreWeave. I built an incident remediation coordinator that maps the hardware affected by an incident, from a single machine up to whole racks, and coordinates the fixes. I also prototyped a multi-agent AI-SRE for incident triage.
 
-> **Currently exploring:** RAG pipelines · on-device inference · systems design
+Now I'm an undergraduate researcher in UW's BioRobotics Lab, using control theory to study how people move and what they optimize for, like accuracy versus effort. I also co-founded and co-lead The Future is Female, a STEM nonprofit in Bellevue. Before that, I worked on ML and particle physics at UW's Hsu Lab.
 
----
+## Featured projects
 
-<!-- ══════════════════════════ TECH STACK ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-B01E42?style=flat-square" width="12"/> Tech Stack <!-- accent: red-wine -->
+### [Query](https://github.com/saachi-surana/query)
+
+A live Q&A platform where AI groups the audience's questions by topic as they come in. It has real-time upvoting, moderation, and an analytics dashboard for the host.
+
+Next.js, TypeScript, Supabase/PostgreSQL, Gemini API, Playwright
+
+### [Bin Sentinel](https://github.com/abhay7dev/bin-sentinel)
+
+Point a camera at an item and get a recycle, trash, compost, or hazardous verdict based on your city's rules: COCO-SSD detects the item in the browser, and Claude classifies it using the city's full guidelines. Built by a team of four, it won Best Use of AI at the Anthropic Startup-a-thon, plus a track award at a second hackathon.
+
+React, TensorFlow.js (COCO-SSD), FastAPI, Claude
+
+### [LeetLingo](https://github.com/saachi-surana/leetlingo)
+
+Duolingo-style interview prep that you host yourself: short lessons on your phone, real coding on your laptop, and one streak for both. It works offline and doesn't need an account.
+
+TypeScript, React Native, Expo
+
+### [StudySync](https://github.com/saachi-surana/studysync)
+
+Turns lectures into notes, cheatsheets, and quizzes. The AI runs entirely on your own machine, with no cloud APIs.
+
+FastAPI, faster-whisper, Ollama, ChromaDB, React
+
+## More projects
+
+| Project | What it is and what it's built with |
+| :-- | :-- |
+| [Jarvis](https://github.com/saachi-surana/Jarvis) | Iron Man-style voice assistant for macOS. Its AI (speech-to-text, LLM, and voice) can run fully on-device, while calendar, Spotify, and web features use the internet.<br><sub>Python, faster-whisper, Ollama, Piper, ElevenLabs (optional)</sub> |
+| [Coral](https://github.com/az-di/Coral) | Group-chat bot, built by a team of four, that found a time everyone could make. It checked calendars, had each person vote privately, and posted the final time.<br><sub>TypeScript, Node.js, Claude API, Supabase, discord.js</sub> |
+| [TraffiCop](https://github.com/saachi-surana/trafficop) | HTTP load balancer with circuit breakers, health checks, and live metrics.<br><sub>Go, Prometheus, Grafana</sub> |
+| [Snip](https://github.com/saachi-surana/snip) | URL shortener with click analytics.<br><sub>Go, React, PostgreSQL, Redis</sub> |
+| [FlexNet](https://github.com/saachi-surana/FlexNet) | CNN that decodes finger movement from ECoG brain signals.<br><sub>PyTorch</sub> |
+| [StellarSort](https://github.com/saachi-surana/UW-PHYS417/blob/main/Lab9_(Stellar_Classification).ipynb) | Neural network that sorts stars, galaxies, and quasars.<br><sub>PyTorch, scikit-learn</sub> |
+| [Path2Profit](https://github.com/saachi-surana/Path2Profit) | Predicts purchases from online shopping behavior.<br><sub>scikit-learn, SMOTE, gradient boosting</sub> |
+| [Notion Planner](https://github.com/saachi-surana/notion-planner) | Mac app for my calendar, tasks, Canvas assignments, and Spotify.<br><sub>Electron, React, JavaScript, SQLite</sub> |
+| [Nightshift](https://github.com/saachi-surana/nightshift) | Tiny neural-network creatures that evolve overnight. An AI agent built and ran it from a spec.<br><sub>TypeScript</sub> |
+
+## Tech stack
+
+What I use most:
+
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL
+- **Web and backend:** React, Next.js, Tailwind CSS, FastAPI, Node.js, PostgreSQL, Supabase
+- **AI and ML:** PyTorch, scikit-learn, Pandas, NumPy, Ollama, ChromaDB
+- **Tools:** Docker, Git, Linux
+
+<details>
+<summary>Everything else</summary>
+
+- **Languages:** C, C++, Go, x86 Assembly, Bash, HTML, CSS
+- **Web and backend:** HTMX, SQLite, SQLAlchemy, Jinja2
+- **AI and ML:** TensorFlow.js, SciPy, LangChain, Gemini API
+- **Observability and tracking:** Prometheus / PromQL, Grafana, Jira
+- **Infrastructure:** Kubernetes, Argo CD
+
+</details>
+
+<br>
 
 <div align="center">
 
-<sub><i>Hover any icon to see its name</i></sub>
-
-**Languages**
-
-![Python](https://skillicons.dev/icons?i=python "Python")
-![Java](https://skillicons.dev/icons?i=java "Java")
-![JavaScript](https://skillicons.dev/icons?i=js "JavaScript")
-![TypeScript](https://skillicons.dev/icons?i=ts "TypeScript")
-![C++](https://skillicons.dev/icons?i=cpp "C++")
-![Go](https://skillicons.dev/icons?i=go "Go")
-![x86 Assembly](https://go-skill-icons.vercel.app/api/icons?i=assembly "x86 Assembly")
-![Bash](https://skillicons.dev/icons?i=bash "Bash")
-![HTML](https://skillicons.dev/icons?i=html "HTML")
-![CSS](https://skillicons.dev/icons?i=css "CSS")
-![SQL](https://skillicons.dev/icons?i=postgres "SQL")
-
-**Frontend**
-
-![React](https://skillicons.dev/icons?i=react "React")
-![Next.js](https://skillicons.dev/icons?i=nextjs "Next.js")
-![HTMX](https://skillicons.dev/icons?i=htmx "HTMX")
-![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")
-
-**Backend &amp; Databases**
-
-![FastAPI](https://skillicons.dev/icons?i=fastapi "FastAPI")
-![Node.js](https://skillicons.dev/icons?i=nodejs "Node.js")
-![PostgreSQL](https://skillicons.dev/icons?i=postgres "PostgreSQL")
-![SQLite](https://skillicons.dev/icons?i=sqlite "SQLite")
-![Supabase](https://skillicons.dev/icons?i=supabase "Supabase")
-![SQLAlchemy](https://go-skill-icons.vercel.app/api/icons?i=sqlalchemy "SQLAlchemy")
-![Jinja2](https://raw.githubusercontent.com/saachi-surana/saachi-surana/main/.github/assets/jinja.svg "Jinja2")
-
-**AI / ML**
-
-![PyTorch](https://skillicons.dev/icons?i=pytorch "PyTorch")
-![TensorFlow.js](https://skillicons.dev/icons?i=tensorflow "TensorFlow.js")
-![scikit-learn](https://skillicons.dev/icons?i=sklearn "scikit-learn")
-![Pandas](https://go-skill-icons.vercel.app/api/icons?i=pandas "Pandas")
-![NumPy](https://go-skill-icons.vercel.app/api/icons?i=numpy "NumPy")
-![SciPy](https://go-skill-icons.vercel.app/api/icons?i=scipy "SciPy")
-![LangChain](https://go-skill-icons.vercel.app/api/icons?i=langchain "LangChain")
-![Ollama](https://go-skill-icons.vercel.app/api/icons?i=ollama "Ollama")
-![Gemini API](https://go-skill-icons.vercel.app/api/icons?i=gemini "Gemini API")
-![ChromaDB](https://raw.githubusercontent.com/saachi-surana/saachi-surana/main/.github/assets/chroma.svg?v=2 "ChromaDB")
-
-**Observability &amp; Monitoring**
-
-![Prometheus / PromQL](https://skillicons.dev/icons?i=prometheus "Prometheus / PromQL")
-![Grafana](https://skillicons.dev/icons?i=grafana "Grafana")
-![Jira](https://go-skill-icons.vercel.app/api/icons?i=jira "Jira")
-
-**Cloud, DevOps &amp; Tooling**
-
-![Kubernetes](https://skillicons.dev/icons?i=kubernetes "Kubernetes")
-![Docker](https://skillicons.dev/icons?i=docker "Docker")
-![Git](https://skillicons.dev/icons?i=git "Git")
-![Argo CD](https://go-skill-icons.vercel.app/api/icons?i=argocd "Argo CD")
-![Linux](https://skillicons.dev/icons?i=linux "Linux")
-
-</div>
-
----
-
-<!-- ══════════════════════════ A QUICK NOTE ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-8B5CF6?style=flat-square" width="12"/> A Quick Note <!-- accent: violet -->
-
-Currently building production-adjacent infrastructure tooling as a **Production Engineering Intern at CoreWeave**, and researching in **UW's BioRobotics Lab**. Previously explored particle physics + ML at the **Hsu Lab**.
-
----
-
-<!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-B01E42?style=flat-square" width="12"/> Projects <!-- accent: red-wine -->
-
-<details open>
-<summary><b>Query</b> — live Q&A platform for presentations & webinars</summary>
-
-<br/>
-
-A live Q&A platform for presentations and webinars (think PollEv / Slido) — AI-powered question clustering via the Gemini API, real-time upvoting, and an analytics dashboard. Built with one other person.
-
-<img src="https://img.shields.io/badge/Next.js-4F46E5?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-6D28D9?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-7C3AED?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-4F46E5?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini_API-6D28D9?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-7C3AED?style=flat-square&logo=playwright&logoColor=white"/>
-
-[github.com/saachi-surana/query](https://github.com/saachi-surana/query)
-
-</details>
-
-<details>
-<summary><b>Bin Sentinel</b> — real-time detection + RAG</summary>
-
-<br/>
-
-Real-time object detection paired with a RAG pipeline, built with a small team. Took home two hackathon awards — **"Best Use of AI"** and a track award.
-
-<img src="https://img.shields.io/badge/TensorFlow.js-4F46E5?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/COCO--SSD-6D28D9?style=flat-square"/> <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=flat-square&logo=chromatic&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-4F46E5?style=flat-square&logo=langchain&logoColor=white"/>
-
-[github.com/abhay7dev/bin-sentinel](https://github.com/abhay7dev/bin-sentinel) <sub>(hosted on a teammate's account)</sub>
-
-</details>
-
-<details>
-<summary><b>StudySync</b> — fully local study assistant</summary>
-
-<br/>
-
-A fully local, on-device study assistant — everything runs on your machine, no external API calls.
-
-<img src="https://img.shields.io/badge/FastAPI-4F46E5?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/faster--Whisper-6D28D9?style=flat-square"/> <img src="https://img.shields.io/badge/Ollama-7C3AED?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/ChromaDB-4F46E5?style=flat-square&logo=chromatic&logoColor=white"/>
-
-[github.com/saachi-surana/studysync](https://github.com/saachi-surana/studysync)
-
-</details>
-
-<details>
-<summary><b>FlexNet</b> — brain-signal classification</summary>
-
-<br/>
-
-Brain-signal (ECoG) classification using a 1D CNN.
-
-<img src="https://img.shields.io/badge/PyTorch-4F46E5?style=flat-square&logo=pytorch&logoColor=white"/>
-
-[github.com/saachi-surana/FlexNet](https://github.com/saachi-surana/FlexNet)
-
-</details>
-
-<details>
-<summary><b>StellarSort</b> — stellar classification</summary>
-
-<br/>
-
-A stellar classification model trained on roughly 100k datapoints.
-
-<img src="https://img.shields.io/badge/PyTorch-4F46E5?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-6D28D9?style=flat-square&logo=scikitlearn&logoColor=white"/>
-
-[github.com/saachi-surana/UW-PHYS417](https://github.com/saachi-surana/UW-PHYS417/blob/main/Lab9_(Stellar_Classification).ipynb)
-
-</details>
-
-<details>
-<summary><b>Path2Profit</b> — classification with SMOTE</summary>
-
-<br/>
-
-A classification model built with SMOTE for class balancing and Gradient Boosting.
-
-<img src="https://img.shields.io/badge/scikit--learn-4F46E5?style=flat-square&logo=scikitlearn&logoColor=white"/>
-
-[github.com/saachi-surana/Path2Profit](https://github.com/saachi-surana/Path2Profit)
-
-</details>
-
-<details>
-<summary><b>Notion Planner</b> — Mac menu-bar app</summary>
-
-<br/>
-
-A Mac menu-bar app that unifies Notion, Google Calendar, and Spotify into one place.
-
-<img src="https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white"/>
-
-[github.com/saachi-surana/notion-planner](https://github.com/saachi-surana/notion-planner)
-
-</details>
-
-<details>
-<summary><b>Jarvis</b> — fully local voice assistant</summary>
-
-<br/>
-
-A fully local voice assistant with an Iron Man–style HUD — handles calendar, Spotify, and web research.
-
-<img src="https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Local_LLM-6D28D9?style=flat-square"/>
-
-[github.com/saachi-surana/Jarvis](https://github.com/saachi-surana/Jarvis)
-
-</details>
-
-<details>
-<summary><b>Snip</b> — production-grade URL shortener</summary>
-
-<br/>
-
-A production-grade URL shortener with click analytics, Redis-cached redirects, JWT/API-key auth, rate limiting, and QR code generation.
-
-<img src="https://img.shields.io/badge/Go_(Chi)-4F46E5?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/React_(Vite)-6D28D9?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-7C3AED?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-4F46E5?style=flat-square&logo=redis&logoColor=white"/>
-
-[github.com/saachi-surana/snip](https://github.com/saachi-surana/snip)
-
-</details>
-
-<details>
-<summary><b>TraffiCop</b> — HTTP load balancer in pure Go</summary>
-
-<br/>
-
-An HTTP load balancer written in pure Go — round-robin routing, per-backend circuit breakers, active health checks, Prometheus metrics, and a live Grafana dashboard.
-
-<img src="https://img.shields.io/badge/Go-4F46E5?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Prometheus-6D28D9?style=flat-square&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-7C3AED?style=flat-square&logo=grafana&logoColor=white"/>
-
-[github.com/saachi-surana/trafficop](https://github.com/saachi-surana/trafficop)
-
-</details>
-
----
-
-<!-- ══════════════════════════ GITHUB ANALYTICS ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-B01E42?style=flat-square" width="12"/> GitHub Analytics <!-- accent: red-wine -->
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saachi-surana&show_icons=true&count_private=true&hide_border=true&title_color=a78bfa&icon_color=8b5cf6&text_color=c4b5fd&bg_color=0d1117" alt="stats"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=saachi-surana&hide_border=true&background=0d1117&stroke=6d28d9&ring=c0264a&fire=c0264a&currStreakNum=ffffff&currStreakLabel=c4b5fd&sideNums=ffffff&sideLabels=c4b5fd&dates=8b8b8b" alt="streak"/>
-
-<br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saachi-surana&layout=compact&hide_border=true&title_color=a78bfa&text_color=c4b5fd&bg_color=0d1117&langs_count=8" alt="top languages"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saachi-surana&bg_color=0d1117&color=c4b5fd&line=c0264a&point=a78bfa&area=true&area_color=7c3aed&hide_border=true" alt="activity graph" width="100%"/>
-
-<br/>
-
-<!-- Snake animation — renders once GitHub Actions is enabled and the snake.yml workflow runs -->
-<img src="https://raw.githubusercontent.com/saachi-surana/saachi-surana/output/github-snake-dark.svg" alt="contribution snake" width="100%"/>
-
-</div>
-
----
-
-<!-- ══════════════════════════ CONNECT ══════════════════════════ -->
-## <img src="https://img.shields.io/badge/-B01E42?style=flat-square" width="12"/> Connect <!-- accent: red-wine -->
-
-<div align="center">
-
-<a href="mailto:saachisurana@outlook.com">
-  <img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/saachi-surana">
-  <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/saachi-surana">
-  <img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://saachi.dev">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
-</div>
-
----
-
-<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saachi-surana/saachi-surana/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saachi-surana/saachi-surana/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/saachi-surana/saachi-surana/output/github-snake-dark.svg" width="100%" alt="Animation of a snake eating its way through the squares of my GitHub contribution graph from the past year">
+</picture>
 
 <i>Always building something new (usually late at night. usually with too many browser tabs open.)</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,40:7c3aed,72:a4315a,100:b81e44&height=150&section=footer" width="100%"/>
 
 </div>
